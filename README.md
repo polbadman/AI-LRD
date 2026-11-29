@@ -20,3 +20,8 @@
 جواب شاید منظورشون از مدل مدل های ریاضی هست که میتونه مثلا چند شاخه علم دم دستی ریاضیات، مفهوم و مکانیزم یاد گیری نرون رو تو شبکه مدل کنه.دقیقآ کاری که این برنامه ساده میکنه.باهاش وربرید و ازش
 یاد بگیرید.
 ;)
+
+<div align="center">
+<img src="media/screenshut.jpg" alt="QueraCode in VS Code — problemset sidebar + problem panel" width="100%" />
+
+</div>
