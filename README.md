@@ -23,5 +23,5 @@
 
 <div align="center">
 <img src="media/screenshut.jpg" alt="QueraCode in VS Code — problemset sidebar + problem panel" width="100%" />
-
+<a href="https://polbadman.github.io/AI-LRD/">demo</a>
 </div>
